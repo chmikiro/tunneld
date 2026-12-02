@@ -15,5 +15,3 @@ class GenerateAppMetadataScreenshots {
 
     @Test fun notificationScreen() = runComposeUiTest { capture(NotificationScreenScreenshot) }
 }
-
-@OptIn(ExperimentalTestApi::class) expect suspend fun ComposeUiTest.capture(screenshot: Screenshot)

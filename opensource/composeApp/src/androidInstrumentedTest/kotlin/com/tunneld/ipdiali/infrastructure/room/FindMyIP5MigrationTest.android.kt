@@ -7,7 +7,7 @@ import androidx.test.platform.app.InstrumentationRegistry
 import org.junit.Rule
 import org.junit.Test
 
-actual class FindMyIP5MigrationTest : AbstractFindMyIP5MigrationTest() {
+class FindMyIP5MigrationTest : AbstractFindMyIP5MigrationTest() {
     private val instrumentation = InstrumentationRegistry.getInstrumentation()
     private val file = instrumentation.targetContext.getDatabasePath("FindMyIP5MigrationTest.db")
     private val driver: SQLiteDriver = AndroidSQLiteDriver()
@@ -21,7 +21,7 @@ actual class FindMyIP5MigrationTest : AbstractFindMyIP5MigrationTest() {
             databaseClass = FindMyIpDatabase::class,
         )
 
-    actual override fun getTestHelper() = helper
+    override fun getTestHelper() = helper
 
-    @Test actual override fun migrate() = super.migrate()
+    @Test override fun migrate() = super.migrate()
 }

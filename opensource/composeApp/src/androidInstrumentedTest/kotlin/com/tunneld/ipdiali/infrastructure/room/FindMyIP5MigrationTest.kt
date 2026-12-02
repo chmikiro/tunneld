@@ -103,9 +103,3 @@ private fun SQLiteStatement.validateAddressHistoryRow(
     assertEquals(expectedNetworkType, getText(4), "NetworkType should match")
     assertEquals(expectedEpochSeconds, getLong(5), "EpochSeconds should match")
 }
-
-expect class FindMyIP5MigrationTest : AbstractFindMyIP5MigrationTest {
-    override fun getTestHelper(): MigrationTestHelper
-
-    override fun migrate()
-}
