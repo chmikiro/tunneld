@@ -8,7 +8,7 @@ License: GPL-3.0-only
 SourceCode: https://gitlab.com/chmikiro-group/tunneld
 IssueTracker: https://github.com/chmikiro/tunneld/issues
 Changelog: https://github.com/chmikiro/tunneld/releases
-WebSite: https://ipdia.li
+WebSite: https://tunneld.app
 
 RepoType: git
 Repo: https://github.com/chmikiro/tunneld.git

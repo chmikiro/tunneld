@@ -55,7 +55,6 @@ import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
-import androidx.compose.material.icons.outlined.Code
 import androidx.compose.material.icons.outlined.Gavel
 import androidx.compose.material.icons.outlined.Language
 import androidx.compose.material.icons.outlined.PrivacyTip
@@ -207,7 +206,7 @@ internal fun SettingsScreen(
             item {
                 ListItem(
                     headlineContent = { Text("Tunnel'd") },
-                    supportingContent = { Text("v0.4.0") },
+                    supportingContent = { Text("v0.4.1") },
                 )
             }
             item {
@@ -221,11 +220,11 @@ internal fun SettingsScreen(
                 Column(modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp)) {
                     Row(modifier = Modifier.fillMaxWidth()) {
                         LinkCell("ipdia.li", Icons.Outlined.Language, { uriHandler.openUri("https://ipdia.li") }, Modifier.weight(1f))
-                        LinkCell("GitHub", Icons.Outlined.Code, { uriHandler.openUri("https://github.com/chmikiro/tunneld") }, Modifier.weight(1f))
+                        LinkCell("Official Site", Icons.Outlined.Language, { uriHandler.openUri("https://tunneld.app") }, Modifier.weight(1f))
                     }
                     Row(modifier = Modifier.fillMaxWidth()) {
-                        LinkCell("Privacy Policy", Icons.Outlined.PrivacyTip, { uriHandler.openUri("https://chmikiro.github.io/tunneld/privacy-policy.html") }, Modifier.weight(1f))
-                        LinkCell("Security & Trust", Icons.Outlined.Shield, { uriHandler.openUri("https://chmikiro.github.io/tunneld/trust-boundaries.html") }, Modifier.weight(1f))
+                        LinkCell("Privacy Policy", Icons.Outlined.PrivacyTip, { uriHandler.openUri("https://www.tunneld.app/privacy-policy.html") }, Modifier.weight(1f))
+                        LinkCell("Security & Trust", Icons.Outlined.Shield, { uriHandler.openUri("https://www.tunneld.app/trust-boundaries.html") }, Modifier.weight(1f))
                     }
                 }
             }

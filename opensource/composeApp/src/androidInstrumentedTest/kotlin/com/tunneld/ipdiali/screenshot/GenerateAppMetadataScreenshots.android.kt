@@ -24,7 +24,7 @@ import com.tunneld.ipdiali.shared.core.presentation.AndroidClipboardManager
 import com.tunneld.ipdiali.shared.core.presentation.AndroidDateFormatter
 
 @OptIn(ExperimentalTestApi::class)
-actual suspend fun ComposeUiTest.capture(screenshot: Screenshot) {
+suspend fun ComposeUiTest.capture(screenshot: Screenshot) {
     var context: Context? = null
 
     setContent {
