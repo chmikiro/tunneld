@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.4.1 (2026-12-02)
+
+### Changed
+
+- **Official links** — the app and project metadata now point to [tunneld.app](https://tunneld.app); Privacy Policy and Security & Trust use the hosted documents on www.tunneld.app
+- **Build security** — updated Gradle to 8.14.4 and aligned build-classpath Netty and Bouncy Castle dependencies with patched versions
+- **Test organization** — moved Android-only migration and screenshot tests out of common JVM tests
+
 ## v0.4.0 (2026-08-23)
 
 ### New features

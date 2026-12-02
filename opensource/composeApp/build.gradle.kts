@@ -29,9 +29,9 @@ buildConfig {
     val feedbackEmailUri = "mailto:$feedbackEmail?subject=Find my IP Feedback"
     buildConfigField("String", "FEEDBACK_EMAIL_URI", "\"$feedbackEmailUri\"")
 
-    val githubUrl = "https://github.com/maksimowiczm/find-my-ip"
-    val githubIssues = "$githubUrl/issues"
-    buildConfigField("String", "GITHUB_URL", "\"$githubUrl\"")
+    val appUrl = "https://tunneld.app"
+    val githubIssues = "https://github.com/chmikiro/tunneld/issues"
+    buildConfigField("String", "APP_URL", "\"$appUrl\"")
     buildConfigField("String", "GITHUB_ISSUES_URL", "\"$githubIssues\"")
 
     val crowdin = "https://crowdin.com/project/find-my-ip"
@@ -111,8 +111,8 @@ android {
         applicationId = "com.tunneld.ipdiali"
         minSdk = libs.versions.android.minSdk.get().toInt()
         targetSdk = libs.versions.android.targetSdk.get().toInt()
-        versionCode = 15
-        versionName = "0.4.0"
+        versionCode = 16
+        versionName = "0.4.1"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
     signingConfigs {
